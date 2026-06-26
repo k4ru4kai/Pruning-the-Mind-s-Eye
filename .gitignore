@@ -1,0 +1,8 @@
+# Ignora la cartella dei documenti pesanti
+Documents/
+
+# Ignora tutti i file PDF
+*.pdf
+
+# Ignora i download incompleti di Chrome/Edge
+*.crdownload
